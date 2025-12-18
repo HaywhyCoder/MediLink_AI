@@ -1,2 +1,4 @@
 venv/
 .env
+!vectorstore/index.faiss
+!vectorstore/index.pkl
