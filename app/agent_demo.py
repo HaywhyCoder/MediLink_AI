@@ -1,21 +1,21 @@
-import os
-from typing import TypedDict, List
+# import os
+# from typing import TypedDict, List
 from dotenv import load_dotenv
 
 from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
-from langchain_core.messages import HumanMessage, AIMessage
+from langchain_core.messages import AIMessage
 from langchain_core.output_parsers import JsonOutputParser, StrOutputParser
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
-from langgraph.graph import MessageState, StateGraph, END
+from langgraph.graph import MessagesState, StateGraph, END
 
 # Load Env
 load_dotenv()
 
 # --- 1. CONFIGURATION ---
-ROUTER_MODEL_ID = "llama3-8b-8192"
-MEDICAL_MODEL_ID = "llama3-70b-8192"
+ROUTER_MODEL_ID = "llama-3.1-8b-instant"
+MEDICAL_MODEL_ID = "llama-3.3-70b-versatile"
 
 # --- 2. SETUP MODELS ---
 # Router (Fast)
@@ -42,7 +42,7 @@ except Exception as e:
     retriever = None
 
 # --- 3. DEFINE STATE ---
-class AgentState(MessageState):
+class AgentState(MessagesState):
     user_id: str
     intent: str
     final_response: str

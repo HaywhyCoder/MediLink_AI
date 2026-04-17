@@ -1,0 +1,37 @@
+{
+  "users": {},
+  "sessions": {
+    "string": [
+      {
+        "role": "user",
+        "content": "hello"
+      }
+    ],
+    "": [
+      {
+        "role": "user",
+        "content": "hello"
+      },
+      {
+        "role": "user",
+        "content": "hello"
+      },
+      {
+        "role": "ai",
+        "content": "Good morning, Lagos Health Clinic. How can I assist you today?"
+      },
+      {
+        "role": "user",
+        "content": "i am having a headache"
+      },
+      {
+        "role": "user",
+        "content": "i am having a headache"
+      },
+      {
+        "role": "ai",
+        "content": "I'm so sorry to hear that you're experiencing a headache. Can you please provide more details about your headache, such as its location, severity, and any accompanying symptoms like nausea or sensitivity to light? This will help me better understand your condition and provide more tailored advice."
+      }
+    ]
+  }
+}

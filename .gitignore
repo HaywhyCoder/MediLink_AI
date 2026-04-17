@@ -1,4 +1,6 @@
+medlink/
 venv/
 .env
 !vectorstore/index.faiss
 !vectorstore/index.pkl
+__pycache__/
