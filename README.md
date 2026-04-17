@@ -1,2 +1,2 @@
 # MediLink_AI
-An CRM agent for hospitals
+A CRM agent for hospitals
